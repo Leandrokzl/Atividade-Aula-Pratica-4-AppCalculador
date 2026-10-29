@@ -12,7 +12,7 @@ public class AplicarBanco {
     //A taxa de juros anual 
 
     private static final double TAXA_ANUAL_CDB = 0.10; // 10% ao ano
-    private static final double TAXA_ANUAL_LCI = 0.08; // 10% ao ano
+    private static final double TAXA_ANUAL_LCI = 0.08; // 08% ao ano
 
     // Método para calcular o rendimento e aplicar o valor em CDB
     public void aplicarCDB(double valorInvestido, int meses) {
